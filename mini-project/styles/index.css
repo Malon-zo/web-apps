@@ -1,0 +1,7 @@
+article { 
+    border: 2px solid var(--graphite);
+    border-radius: 4px;
+    box-shadow: 4px 4px var(--tomato);
+    width: 40vw;
+    padding: 2vw;
+}

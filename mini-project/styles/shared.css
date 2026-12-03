@@ -7,14 +7,22 @@
     "HEXP" 0;
 }
 
+:root {
+    --tomato: #fb4d3dff;
+    --aquamarine: #17a398;
+    --seashell: #f7ebe8ff;
+    --graphite: #444140ff;
+    --shadow-grey: #1e1e24ff;
+}
+
 * {
     margin: 0;
     padding: 0;
 }
 
 html {
-    background-color: #14141f;
-    color: aliceblue;
+    background-color: var(--seashell);
+    color: var(--shadow-grey);
 }
 
 body {
@@ -22,60 +30,76 @@ body {
     margin: 0;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
+    /* align-items: center;
+    justify-content: space-between; */
 }
 
 main {
     min-width: 20vw;
     max-width: 80vw;
+    margin: 2rem;
 }
 
 header {
     position: sticky;
-    top: 0;
-    background-color: #09090e;  
+    top: 0;  
+    box-shadow: 0px 4px var(--graphite);
 }
 
 #nav-bar {
-    min-width: 100vw;
+    width: 100vw;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
+    margin: 1.2rem 0 1.2rem 0;
 }
 
-header {
-    padding: 1rem;
+.nav-bar-item {
+    width: 12vw;
+    padding: 1vw;
+    border: solid 1px var(--shadow-grey);
+    border-radius: 4px;
+    box-shadow: 4px 4px var(--graphite);
+    color: var(--shadow-grey);
+    text-align: center;
+    text-decoration: none;
 }
 
-#nav-bar-item {
-    /* margin: 1.2rem; */
-    padding: 1rem;
-    border: solid 1px #212134;
-    border-radius: 0.8rem;
-    color: aliceblue;
+.nav-bar-item div {
+    display: inline-block;
 }
 
-#nav-bar-item:hover {
-    background-color: #24242a;
-    color: aliceblue;
-    box-shadow: 2px 2px aliceblue;
+.nav-bar-item h3 {
+    background-image: linear-gradient(var(--shadow-grey), var(--shadow-grey));
+    background-size: 0% 0.1em;
+    background-position-y: 100%;
+    background-position-x: 0%;
+    background-repeat: no-repeat;
+    transition: background-size 0.2s ease-in-out;
+
+}
+
+.nav-bar-item:hover, .nav-bar-item:focus, .nav-bar-item:active{
+    box-shadow: 4px 4px var(--tomato);
+}
+
+.nav-bar-item:hover h3, .nav-bar-item:focus h3, .nav-bar-item:active h3 {
+    background-size: 100% 0.1em;
 }
 
 footer { 
     width: 100vw;
     display: flex;
     justify-content: center;
-    background-color: #09090e;
 }
 
 footer h4 {
     margin: 2rem;
-    color:#a1a1b4;
+    color: var(--shadow-grey);
 }
 
 a {
-    color: aliceblue;
+    text-decoration-line: none;
 }
 
 textarea {
