@@ -1,0 +1,38 @@
+body { 
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+div, img {
+    display:inline-block;
+    height: 100px;
+    width: 100px;
+}
+
+#break {
+    flex-basis: 100%;
+    height: 0;
+}
+
+#uno {
+    background-color: aquamarine;
+}
+
+#dos {
+   background-color: yellow; 
+}
+
+#tres {
+    background-color: greenyellow;
+}
+
+#cinco {
+    background-color: paleturquoise;
+}
