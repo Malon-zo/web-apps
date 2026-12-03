@@ -10,11 +10,11 @@
     <title>My Website</title>
     <link
         rel="stylesheet"
-        href="../styles/Shared.css"
+        href="../styles/shared.css"
     />
     <link
         rel="stylesheet"
-        href="../styles/Projects.css"
+        href="../styles/projects.css"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,21 +24,28 @@
 <body class="readex-pro">
     <header>
         <nav id="nav-bar">
-            <a id="a2" href="./Projects.html">
+            <a id="a1" href="../index.html">
+                <div id="nav-bar-item">
+                    Strona Główna
+                </div>
+            </a>
+
+            <a id="a1" href="./projects.html">
                 <div id="nav-bar-item">
                     Projekty
                 </div>
             </a>
+                
             
-            <a id="a3" href="./Gallery.html">
+            <a id="a2" href="./gallery.html">
                 <div id="nav-bar-item">
                     Galeria
                 </div>
             </a>
             
-            <a id="a1" href="../index.html">
+            <a id="a3" href="./contact.html">
                 <div id="nav-bar-item">
-                    Strona Główna
+                    Kontakt
                 </div>
             </a>
         </nav>
@@ -50,7 +57,7 @@
             <form>
                 <div>
                     <label for="email">Email</label><br>
-                    <input id="email" name="email" type="email" placeholder="your_mail@domain"/>
+                    <input id="email" name="email" type="email" placeholder="your_mail@domain" required/>
                 </div>
                 
                 <div>
@@ -64,7 +71,7 @@
                 
                 <div>
                     <label for="message">Treść wiadomości</label><br>
-                    <textarea name="message" id="message" cols="50" rows="10"></textarea>
+                    <textarea name="message" id="message" cols="50" rows="10" required></textarea>
                 </div>
 
                 <div>
@@ -76,7 +83,7 @@
     </main>
 
     <footer>
-        <h4>Filip Flak</h4>
+        <h4>Autor: Filip Flak</h4>
     </footer>
 
     <script src="index.js"></script>

@@ -44,12 +44,16 @@ header {
     justify-content: space-evenly;
 }
 
+header {
+    padding: 1rem;
+}
+
 #nav-bar-item {
-    margin: 1.2rem;
+    /* margin: 1.2rem; */
     padding: 1rem;
     border: solid 1px #212134;
     border-radius: 0.8rem;
-    color:#a1a1b4;
+    color: aliceblue;
 }
 
 #nav-bar-item:hover {
@@ -66,10 +70,23 @@ footer {
 }
 
 footer h4 {
-    margin: 1rem;
+    margin: 2rem;
     color:#a1a1b4;
 }
 
 a {
     color: aliceblue;
+}
+
+textarea {
+    resize: none;
+}
+
+.horizontal-section {
+    display: flex;
+    flex-direction: row;
+}
+
+.horizontal-section > div {
+    margin: 2rem;
 }
