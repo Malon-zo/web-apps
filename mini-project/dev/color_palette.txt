@@ -1,9 +1,9 @@
 /* CSS HEX */
---tomato: #fb4d3dff;
+--tomato: #fb4d3d;
 --aquamarine: #17a398;
---seashell: #f7ebe8ff;
---graphite: #444140ff;
---shadow-grey: #1e1e24ff;
+--seashell: #f7ebe8;
+--graphite: #444140;
+--shadow-grey: #1e1e24;
 
 /* CSS HSL */
 --tomato: hsla(5, 96%, 61%, 1);

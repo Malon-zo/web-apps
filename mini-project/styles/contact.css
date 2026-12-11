@@ -1,0 +1,30 @@
+:root {
+    --tomato: #fb4d3dff;
+    --aquamarine: #17a398;
+    --seashell: #f7ebe8ff;
+    --graphite: #444140ff;
+    --shadow-grey: #1e1e24ff;
+}
+
+.bg {
+    background-color: var(--seashell);
+}
+
+.spacing {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.margin1 {
+    margin: 1vw;
+}
+
+.border {
+    border: 2px solid var(--graphite);
+}
+
+.box-shadow {
+    border-radius: 4px;
+    box-shadow: 4px 4px var(--tomato);
+}

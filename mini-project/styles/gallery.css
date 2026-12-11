@@ -1,3 +1,11 @@
+:root {
+    --tomato: #fb4d3dff;
+    --aquamarine: #17a398;
+    --seashell: #f7ebe8ff;
+    --graphite: #444140ff;
+    --shadow-grey: #1e1e24ff;
+}
+
 img, video {
     width: 24rem;
     height: 16rem;

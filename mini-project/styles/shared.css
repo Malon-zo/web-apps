@@ -26,12 +26,14 @@ html {
 }
 
 body {
-    height: 100vh;
+    min-height: 100vh;
     margin: 0;
     display: flex;
     flex-direction: column;
-    /* align-items: center;
-    justify-content: space-between; */
+    align-items: center;
+    justify-content: space-between;
+    background: #f7ebe8 url("../public/images/tlo-kafelek-duzy.svg") repeat;
+    background-size: 1200px 1200px;
 }
 
 main {
@@ -42,8 +44,20 @@ main {
 
 header {
     position: sticky;
-    top: 0;  
-    box-shadow: 0px 4px var(--graphite);
+    top: -10vh;
+    box-shadow: 0px 0.4vh var(--graphite);
+    background-color: var(--seashell);
+}
+
+.nav-bar-drawer {
+    position: absolute;
+    height: 6vh;
+    width: 100vw;
+}
+
+header:hover, .nav-bar-drawer:hover header {
+    top: 0;
+    transition: all 0.4s;
 }
 
 #nav-bar {
@@ -55,7 +69,7 @@ header {
 }
 
 .nav-bar-item {
-    width: 12vw;
+    width: 13vw;
     padding: 1vw;
     border: solid 1px var(--shadow-grey);
     border-radius: 4px;
@@ -70,6 +84,7 @@ header {
 }
 
 .nav-bar-item h3 {
+    font-size: 1.6vw;
     background-image: linear-gradient(var(--shadow-grey), var(--shadow-grey));
     background-size: 0% 0.1em;
     background-position-y: 100%;
@@ -91,6 +106,8 @@ footer {
     width: 100vw;
     display: flex;
     justify-content: center;
+    background-color: var(--seashell);
+    box-shadow: 0 -0.4vh var(--graphite);
 }
 
 footer h4 {
@@ -102,15 +119,36 @@ a {
     text-decoration-line: none;
 }
 
+article { 
+    border: 2px solid var(--graphite);
+    border-radius: 4px;
+    width: 40%;
+    padding: 2vw;
+    box-shadow: 4px 4px var(--tomato);
+    background-color: var(--seashell);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
 textarea {
     resize: none;
 }
 
 .horizontal-section {
     display: flex;
-    flex-direction: row;
+    justify-content: space-evenly;
 }
 
-.horizontal-section > div {
-    margin: 2rem;
+.round-borders {
+    border-radius: 50%;
+}
+
+img {
+    height: 30vh;
+    width: auto;
+}
+
+.tall-splitter {
+    height: 50vh;
 }
