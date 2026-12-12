@@ -28,3 +28,7 @@
     border-radius: 4px;
     box-shadow: 4px 4px var(--tomato);
 }
+
+textarea {
+    resize: none;
+}

@@ -36,12 +36,6 @@ body {
     background-size: 1200px 1200px;
 }
 
-main {
-    min-width: 20vw;
-    max-width: 80vw;
-    margin: 2rem;
-}
-
 header {
     position: sticky;
     top: -10vh;
@@ -51,6 +45,7 @@ header {
 
 .nav-bar-drawer {
     position: absolute;
+    top: 80px;
     height: 6vh;
     width: 100vw;
 }
@@ -129,10 +124,6 @@ article {
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
-}
-
-textarea {
-    resize: none;
 }
 
 .horizontal-section {
