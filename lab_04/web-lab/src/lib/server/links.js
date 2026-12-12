@@ -19,3 +19,31 @@ export function listLinks() {
 export function addLink(title, url) {
     return insert.get(title, url);
 }
+
+/** @param {number} id */
+export function getLink(id) {
+    const get = db.prepare('SELECT id, title, url FROM links WHERE id = ?');
+    return get.get(id);
+}
+
+/** @param {number} id */
+export function deleteLink(id) {
+    const del = db.prepare('DELETE FROM links WHERE id = ?');
+    return del.run(id);
+}
+
+/** @param {number} id @param {string} title @param {string} url */
+export function editLink(id, title, url) {
+    const update = db.prepare('UPDATE links SET title = ?, url = ? WHERE id = ?');
+    return update.run(title, url, id);
+}
+
+export function getLinksCount() {
+    const count = db.prepare('SELECT COUNT(*) as count FROM links');
+    return count.get() ? count.get() : { count: 0 };
+}
+
+export function getRandomLink() {
+    const randomLink = db.prepare('SELECT id, title, url FROM links ORDER BY RANDOM() LIMIT 1');
+    return randomLink.get();
+}
