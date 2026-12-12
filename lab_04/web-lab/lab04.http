@@ -16,3 +16,16 @@ PUT http://localhost:5173/api/links/3
 Content-Type: application/json
 
 {"title":"MDN","url":"https://google.com"}
+
+### Pobierz liczbę linków
+GET http://localhost:5173/api/links/count
+
+### Pobierz link o podanym id
+GET http://localhost:5173/api/links/2
+
+### Pobierz losowy link
+GET http://localhost:5173/api/links/random
+
+### Pobierz rekomendowane linki
+GET http://localhost:5173/api/recommendations
+Authorization: Bearer {{$dotenv CATALOG_TOKEN}}
